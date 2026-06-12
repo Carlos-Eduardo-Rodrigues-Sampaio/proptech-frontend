@@ -1,7 +1,6 @@
 {
   "plugins": [
     "expo-font",
-    "expo-image",
     "expo-router",
     "expo-splash-screen",
     "expo-status-bar",
